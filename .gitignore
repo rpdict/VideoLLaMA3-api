@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+server.out.log
+server.err.log
+server.pid
+
+.env
+.venv/
+venv/
+
+# local request examples
+body.json
