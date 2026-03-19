@@ -73,6 +73,10 @@ curl.exe -X POST "http://127.0.0.1:8000/v1beta/models/DAMO-NLP-SG/VideoLLaMA3-2B
   -H "Content-Type: application/json" `
   -d "{\"contents\":[{\"role\":\"user\",\"parts\":[{\"text\":\"请总结这个视频的主要内容\"},{\"fileData\":{\"mimeType\":\"video/mp4\",\"fileUri\":\"D:/data/demo.mp4\"}}]}],\"generationConfig\":{\"temperature\":0.2,\"maxOutputTokens\":256},\"videoConfig\":{\"fps\":1.0,\"maxFrames\":32}}"
 ```
+或者
+```powershell
+curl.exe -sS -X POST "http://127.0.0.1:8000/v1beta/models/DAMO-NLP-SG/VideoLLaMA3-2B-Image:generateContent?key=dummy" -H "Content-Type: application/json" --data-binary "@D:\code\VideoLLaMA3-api\body.json" --max-time 420
+```
 
 或者直接用 PowerShell 原生方式：
 
